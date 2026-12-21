@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.9.1] - 2026-12-21
+
+### Fixed
+
+- Mistral Vibe usage bars pick up the credential fallbacks and OIDC support in
+  `@juanbenjumea/pi-provider-usage-fetcher` 0.5.0. The dependency now requires
+  `^0.5.0`, so a stale `auth.json` key no longer leaves the `vibe` row at
+  `HTTP 401`.
+
 ## [0.9.0] - 2026-12-08
 
 ### Added
