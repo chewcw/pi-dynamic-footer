@@ -33,6 +33,7 @@ const PROVIDER_SHORT: Record<string, string> = {
   "cline-pass": "cp",
   "opencode-go": "og",
   "opencode": "og",
+  "vercel-ai-gateway": "vg",
   codex: "cx",
   claude: "cl",
   umans: "um",
