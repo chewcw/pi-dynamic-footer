@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.10.0] - 2026-12-25
+
+### Added
+
+- Quota bars for dl and Vercel AI Gateway. dl meters the weekly shared budget from the key written by `dl login`; Vercel meters the Token Pass and 5-hour windows from AI Gateway credits, with the credit balance in `/usage`.
+
+### Changed
+
+- Requires `@juanbenjumea/pi-provider-usage-fetcher` 0.6.0 for the new fetchers; Vercel uses the short footer tag `vg`.
+
 ## [0.9.1] - 2026-12-21
 
 ### Fixed
