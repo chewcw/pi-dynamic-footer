@@ -145,7 +145,7 @@ npm run typecheck
 
 ### Releasing
 
-1. Bump `version` in `package.json` and add a matching `## [x.y.z]` section at the top of `CHANGELOG.md`. CI fails if they disagree.
+1. Bump `version` in `package.json` and add a matching `## [x.y.z]` section at the top of `CHANGELOG.md`. CI fails if they disagree. Keep the notes to roughly 2-3 rows (about 200 words); `npm run check:release-notes` checks them, and the tracked pre-push hook does too after `git config core.hooksPath .githooks`.
 2. Commit, tag `vX.Y.Z`, and push the tag. `publish.yml` verifies the tree, refuses existing versions, and waits until the tarball is downloadable.
 3. Run `npm run verify:published` to compare the published tarball with a local `npm pack`. Compare file contents; shasums differ because compression happens on the CI runner.
 
