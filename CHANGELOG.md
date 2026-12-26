@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- Fork change: depends on `chewcw/pi-provider-usage-fetcher` (`feat/commandcode-bearer`) instead of the npm release. CommandCode quota now tries a Bearer token against the alpha billing endpoints first, with the browser-cookie path as fallback.
+
 ## [0.10.0] - 2026-12-25
 
 ### Added
